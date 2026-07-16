@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>StudyPilot | Navigate Your College Journey</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <span>StudyPilot</span>
+
+        </div>
+
+        <ul>
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#generator">Roadmap</a>
+            </li>
+
+            <li>
+                <a href="#features">Features</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+        </ul>
+
+        <button id="themeButton">
+
+            <i class="fa-solid fa-moon"></i>
+
+        </button>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-left">
+
+            <h1>
+
+                Your Personal
+
+                <span>
+
+                    College Companion
+
+                </span>
+
+            </h1>
+
+            <p>
+
+                Stop wondering what to study next.
+
+                StudyPilot creates a personalized learning roadmap
+
+                based on your course, interests,
+
+                and dream career.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#generator"
+                    class="primary-btn">
+
+                    Get Started
+
+                </a>
+
+                <a href="#features"
+                    class="secondary-btn">
+
+                    Learn More
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="glass-card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h2>
+
+                    Build Your Future
+
+                </h2>
+
+                <p>
+
+                    Skills.
+
+                    Projects.
+
+                    Certifications.
+
+                    Career Roadmaps.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats">
+
+        <div class="stat-card">
+
+            <h2>
+
+                50+
+
+            </h2>
+
+            <p>
+
+                Skills Covered
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>
+
+                100+
+
+            </h2>
+
+            <p>
+
+                Learning Resources
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>
+
+                200+
+
+            </h2>
+
+            <p>
+
+                Project Ideas
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <h2>
+
+                20+
+
+            </h2>
+
+            <p>
+
+                Career Paths
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ROADMAP ================= -->
+
+    <section
+        class="generator"
+        id="generator">
+
+        <h2>
+
+            Generate Your Personalized Roadmap
+
+        </h2>
+
+        <p>
+
+            Fill the details below and
+
+            StudyPilot will recommend
+
+            what you should learn next.
+
+        </p>
+
+        <div class="form">
+
+            <div class="input-box">
+
+                <label>
+
+                    Course
+
+                </label>
+
+                <select id="course">
+
+                    <option>
+
+                        Select Course
+
+                    </option>
+
+                    <option>
+
+                        Computer Science
+
+                    </option>
+
+                    <option>
+
+                        Information Technology
+
+                    </option>
+
+                    <option>
+
+                        Artificial Intelligence
+
+                    </option>
+
+                    <option>
+
+                        Electronics
+
+                    </option>
+
+                    <option>
+
+                        Mechanical
+
+                    </option>
+
+                    <option>
+
+                        Civil
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>
+
+                    Year
+
+                </label>
+
+                <select id="year">
+
+                    <option>
+
+                        Select Year
+
+                    </option>
+
+                    <option>
+
+                        First Year
+
+                    </option>
+
+                    <option>
+
+                        Second Year
+
+                    </option>
+
+                    <option>
+
+                        Third Year
+
+                    </option>
+
+                    <option>
+
+                        Fourth Year
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>
+
+                    Career Goal
+
+                </label>
+
+                <select id="career">
+
+                    <option>
+
+                        Select Goal
+
+                    </option>
+
+                    <option>
+
+                        Software Engineer
+
+                    </option>
+
+                    <option>
+
+                        Cloud Engineer
+
+                    </option>
+
+                    <option>
+
+                        AI Engineer
+
+                    </option>
+
+                    <option>
+
+                        Cyber Security
+
+                    </option>
+
+                    <option>
+
+                        Data Scientist
+
+                    </option>
+
+                    <option>
+
+                        Full Stack Developer
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>
+
+                    Skill Level
+
+                </label>
+
+                <select id="level">
+
+                    <option>
+
+                        Beginner
+
+                    </option>
+
+                    <option>
+
+                        Intermediate
+
+                    </option>
+
+                    <option>
+
+                        Advanced
+
+                    </option>
+
+                </select>
+
+            </div>
+
+            <button
+                id="generateRoadmap">
+
+                Generate Roadmap
+
+            </button>
+
+        </div>
+
+    </section>
+
+        <!-- ================= ROADMAP RESULT ================= -->
+
+    <section class="roadmap-result">
+
+        <h2>Your Personalized Learning Roadmap</h2>
+
+        <p class="result-subtitle">
+            Your recommendations will appear here after clicking
+            <strong>Generate Roadmap</strong>.
+        </p>
+
+        <div id="roadmapOutput" class="roadmap-grid">
+
+            <div class="roadmap-card">
+
+                <i class="fa-solid fa-book-open"></i>
+
+                <h3>Subjects</h3>
+
+                <ul>
+                    <li>Select your details first.</li>
+                </ul>
+
+            </div>
+
+            <div class="roadmap-card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Skills</h3>
+
+                <ul>
+                    <li>Your skill roadmap appears here.</li>
+                </ul>
+
+            </div>
+
+            <div class="roadmap-card">
+
+                <i class="fa-solid fa-diagram-project"></i>
+
+                <h3>Projects</h3>
+
+                <ul>
+                    <li>Project recommendations appear here.</li>
+                </ul>
+
+            </div>
+
+            <div class="roadmap-card">
+
+                <i class="fa-solid fa-certificate"></i>
+
+                <h3>Certifications</h3>
+
+                <ul>
+                    <li>Certification suggestions appear here.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= FEATURES ================= -->
+
+    <section id="features" class="features">
+
+        <h2>Why Choose StudyPilot?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-compass"></i>
+
+                <h3>Personalized Roadmaps</h3>
+
+                <p>
+                    Get recommendations based on your course,
+                    year and career goal.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Technical Skills</h3>
+
+                <p>
+                    Learn the technologies that companies
+                    actually expect from graduates.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <h3>Project Ideas</h3>
+
+                <p>
+                    Discover beginner, intermediate and advanced
+                    project ideas.
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-rocket"></i>
+
+                <h3>Career Growth</h3>
+
+                <p>
+                    Build your roadmap from first year
+                    until placements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= RESOURCES ================= -->
+
+    <section class="resources">
+
+        <h2>Recommended Resources</h2>
+
+        <div class="resource-grid">
+
+            <div class="resource-card">
+
+                <i class="fa-brands fa-youtube"></i>
+
+                <h3>YouTube</h3>
+
+                <p>
+                    Learn visually from top educators.
+                </p>
+
+            </div>
+
+            <div class="resource-card">
+
+                <i class="fa-solid fa-laptop"></i>
+
+                <h3>Practice</h3>
+
+                <p>
+                    Improve coding with LeetCode,
+                    HackerRank and CodeChef.
+                </p>
+
+            </div>
+
+            <div class="resource-card">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>Documentation</h3>
+
+                <p>
+                    Learn from official documentation
+                    and guides.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about">
+
+        <h2>About StudyPilot</h2>
+
+        <p>
+
+            StudyPilot is designed for college students who
+            don't know what to learn next.
+
+            Instead of searching through hundreds of videos,
+            blogs and roadmaps, StudyPilot creates a personalized
+            learning path based on your interests.
+
+        </p>
+
+    </section>
+
+
+
+
+
+    <!-- ================= CTA ================= -->
+
+    <section class="cta">
+
+        <h2>
+
+            Start Your Learning Journey Today
+
+        </h2>
+
+        <p>
+
+            Build skills.
+
+            Create projects.
+
+            Get internships.
+
+            Crack placements.
+
+        </p>
+
+        <a href="#generator">
+
+            Generate My Roadmap
+
+        </a>
+
+    </section>
+
+
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <span>StudyPilot</span>
+
+        </div>
+
+        <p>
+
+            Helping students discover
+            what to learn and how to build
+            their dream career.
+
+        </p>
+
+        <div class="social-icons">
+
+            <a href="#">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="#">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+
+            © 2026 StudyPilot.
+            Designed with ❤️ by Arthesh.
+
+        </p>
+
+    </footer>
+
+
+
+
+
+    <!-- Scroll To Top -->
+
+    <button id="topButton">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
